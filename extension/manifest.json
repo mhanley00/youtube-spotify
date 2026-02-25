@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube ↔ Spotify Link Copier",
+  "version": "0.1.0",
+  "description": "Adds buttons on YouTube and Spotify Web Player to copy the matching song link on the other service.",
+  "permissions": ["clipboardWrite", "tabs"],
+  "host_permissions": [
+    "https://api.song.link/*"
+  ],
+  "background": {
+    "service_worker": "service_worker.js"
+  },
+  "action": {
+    "default_title": "YouTube ↔ Spotify"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.youtube.com/*",
+        "https://youtube.com/*",
+        "https://m.youtube.com/*",
+        "https://music.youtube.com/*"
+      ],
+      "js": ["content_youtube.js"],
+      "css": ["ui.css"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["https://open.spotify.com/*"],
+      "js": ["content_spotify.js"],
+      "css": ["ui.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
