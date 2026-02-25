@@ -1,0 +1,33 @@
+README.md
+  edfc8edbda6cb80a 1-36
+extension/manifest.json
+  edfc8edbda6cb80a 1-35
+extension/content_youtube.js
+  edfc8edbda6cb80a 1-318
+extension/ui.css
+  edfc8edbda6cb80a 1-68
+extension/content_spotify.js
+  edfc8edbda6cb80a 1-340
+extension/service_worker.js
+  edfc8edbda6cb80a 1-254
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.5",
+  "base_commit_sha": "fcbe54f6c289fa2b6ce7d8c9101e173c6765a943",
+  "prompts": {
+    "edfc8edbda6cb80a": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "182bfb5f-27d8-444f-8067-2443cc9b6bc8",
+        "model": "gpt-5.2-xhigh-fast"
+      },
+      "human_author": "Madeline Hanley <madeline.hanley@scribehow.com>",
+      "messages": [],
+      "total_additions": 1110,
+      "total_deletions": 59,
+      "accepted_lines": 1051,
+      "overriden_lines": 0
+    }
+  }
+}
